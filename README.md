@@ -52,4 +52,4 @@ This project utilizes several third-party libraries (via CDN) to enhance aesthet
 
 ## Deployment
 
-Hosted on [Vercel](https://vercel.com). Live preview: `https://web-portfolio-angga-priyadi.vercel.app/`
+Hosted on [Vercel](https://vercel.com). Live preview: [web-portfolio-angga-priyadi.vercel.app](https://web-portfolio-angga-priyadi.vercel.app/)
